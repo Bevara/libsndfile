@@ -1,0 +1,57 @@
+{
+    "name": "libsndfile",
+    "Format": [
+        "VOC",
+        "8SVX",
+        "W64",
+        "RF64",
+        "NIST SPHERE",
+        "IRCAM",
+        "AVR",
+        "PAF",
+        "XI",
+        "CAF"
+    ],
+    "version": "1.0.0",
+    "description": "libsndfile decoder (VOC, 8SVX, W64, RF64, NIST SPHERE, IRCAM, AVR, PAF, XI, CAF)",
+    "filters": [
+        "snddec"
+    ],
+    "help": "This filter decodes VOC, 8SVX, W64, RF64, NIST SPHERE, IRCAM, AVR, PAF, XI and CAF audio using libsndfile.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://bevara.ddns.net/sources/libsndfile.accessor",
+    "filter_source": {
+        "snddec": "dec_sndfile.c"
+    },
+    "extension": {
+        "voc": "audio",
+        "8svx": "audio",
+        "svx": "audio",
+        "w64": "audio",
+        "rf64": "audio",
+        "sph": "audio",
+        "nist": "audio",
+        "ircam": "audio",
+        "avr": "audio",
+        "paf": "audio",
+        "xi": "audio",
+        "caf": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "PCM, DPCM and ADPCM containers; external codecs (FLAC, Vorbis, Opus, MPEG) not built",
+        "checked": "2026-12-08"
+    }
+}
